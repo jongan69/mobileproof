@@ -30,6 +30,19 @@ MobileProof reports one of three evidence levels:
 It does not claim that arbitrary software is bug-free. Read [What verification
 means](docs/concepts/verification.md) before using a badge as a release gate.
 
+## Independent mobile QA and integration work
+
+If your team needs help defining or debugging a reproducible Expo or React Native
+smoke-test flow, [contact Jonathan Gan through his project-work page](https://pages.jongan.com/services/).
+A suggested first engagement covers one app, one target platform, one critical
+journey, and a written evidence report with reproduction steps and any explicit
+limitations. The scope, available test devices, and acceptance criteria are agreed
+before work begins. No verification badge or release-readiness guarantee is sold.
+
+MobileProof remains MIT licensed and free to use. Public bugs and feature requests
+belong in the [issue tracker](https://github.com/jongan69/mobileproof/issues); see
+[SUPPORT.md](SUPPORT.md) for support and responsible issue reporting.
+
 ## Commands
 
 ```text
