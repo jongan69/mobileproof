@@ -4,7 +4,19 @@ packages:
 autoInstallPeers: false
 
 overrides:
-  vite: 6.4.3
+  vite: 6.4.6
+  fast-uri: 3.1.9
+  cross-spawn: 7.1.1
+  js-yaml@3: 3.15.2
+  js-yaml@4: 4.3.2
+  source-map-js: 1.2.2
+  minimatch@11: 11.0.12
+  brace-expansion@5: 5.0.12
+  vue: 3.5.42
+  semver@7: 7.8.6
+  # tsup 8's esbuild range predates the development-only security patch.
+  # Restrict the exception to the affected build toolchain; retain Vite's own range.
+  esbuild@0.27: 0.28.2
 
 allowBuilds:
   esbuild: true
