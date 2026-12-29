@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Node.js 22 or newer.
+- Node.js 22.13 or newer; a supported LTS release is recommended.
 - Java 17 or newer.
 - Maestro CLI.
 - Android SDK/ADB for Android.

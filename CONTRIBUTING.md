@@ -1,6 +1,6 @@
 # Contributing
 
-Use Node.js 22+ and pnpm 11. Run `pnpm check` before opening a pull request.
+Use Node.js 22.13+, 24, or a newer supported LTS and pnpm 11. Run `pnpm check` before opening a pull request.
 Public interfaces require tests, documentation, and a changeset. Security-
 sensitive changes require a threat-model note in the pull request.
 
