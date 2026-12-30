@@ -45,6 +45,27 @@ mobileproof clean      Remove expired artifacts
 See the [documentation](docs/index.md), [security model](docs/guide/security.md),
 and [architecture](docs/guide/architecture.md).
 
+## Build and test from source
+
+Use Node.js 22.13 or newer on the 22.x line, or Node.js 24, with pnpm 11.18.0.
+From the repository root, install the locked workspace dependencies and run
+the same checks used for pull requests.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm check
+pnpm docs:build
+```
+
+For a shorter local check, run `pnpm build` before `pnpm test` so the CLI
+can import the compiled workspace packages. Run `pnpm release:check` after
+building to compare the CLI version and schema files with their sources.
+The full `pnpm check` also runs type checking, lint, documentation link
+checks and dependency audits. The audits need registry access.
+
+These commands check the toolkit itself. To exercise a mobile app, use the
+[quick start](#quick-start) in that app with a configured device and Maestro.
+
 ## Status
 
 `0.1.x` is the implementation preview. Public configuration is versioned, but

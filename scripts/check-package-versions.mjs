@@ -14,4 +14,12 @@ if (reported !== manifest.version) {
   throw new Error(`CLI reports ${reported}, but package.json declares ${manifest.version}`);
 }
 
+for (const name of ['mobileproof.schema.json', 'coverage.schema.json']) {
+  const source = await readFile(new URL(`../packages/config/schema/${name}`, import.meta.url));
+  const built = await readFile(new URL(`../packages/config/dist/schema/${name}`, import.meta.url));
+  if (!source.equals(built)) {
+    throw new Error(`Built schema differs from source: ${name}`);
+  }
+}
+
 process.stdout.write(`Verified mobileproof CLI version ${reported}.\n`);
